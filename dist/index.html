@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krims Code Portal - command center</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Orbitron:wght@500;700;900&family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/assets/index-CnuHpSB3.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-C8B1SfQt.css">
+</head>
+<body>
+  <!-- Cyberpunk Background Matrix Canvas -->
+  <canvas id="matrix-bg"></canvas>
+
+  <div class="app-container">
+    <!-- Header Command Center -->
+    <header class="header">
+      <div class="logo-area">
+        <div class="logo-icon">K</div>
+        <div class="logo-text">
+          <h1>KRIMS CODE</h1>
+          <span>DEVELOPER PORTAL & SANDBOX</span>
+        </div>
+      </div>
+      <nav class="nav-tabs">
+        <button class="tab-btn active" data-tab="portfolio">💻 PORTFOLIO</button>
+        <button class="tab-btn" data-tab="status">🟢 BOT STATUS</button>
+        <button class="tab-btn" data-tab="sandbox">💬 AI SANDBOX</button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <!-- 1. PORTFOLIO TAB -->
+      <section id="tab-portfolio" class="tab-section active">
+        <div class="hero-section">
+          <h2>DEVELOPER WORKSPACE PORTFOLIO</h2>
+          <p>Explore native packages, CLI libraries, IDE builders, and scifi dimensions coded by Krishiv.</p>
+        </div>
+
+        <!-- GitHub SVG Profile Cards -->
+        <div class="stats-row">
+          <div class="svg-card-wrapper">
+            <h4 class="card-title-mini">🏆 CODE ARCHITECT STATS</h4>
+            <img src="https://raw.githubusercontent.com/Krylo-60/github-profile-readme/main/krims-stats.svg" class="stats-svg" alt="Krims Stats">
+          </div>
+          <div class="svg-card-wrapper">
+            <h4 class="card-title-mini">👾 SCIFI DEVELOPER TROPHIES</h4>
+            <img src="https://raw.githubusercontent.com/Krylo-60/github-profile-readme/main/krims-trophies.svg" class="stats-svg" alt="Krims Trophies">
+          </div>
+        </div>
+
+        <h3 class="section-title-neon">📦 NATIVE LIBRARIES & IDE PROJECTS</h3>
+        <div class="projects-grid">
+          <!-- CLI -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-header">
+              <span class="project-badge">PyPI / NPM</span>
+              <h4>krims-code-cli</h4>
+            </div>
+            <p>A 100% native Python terminal CLI tool configured to query serverless chatbot instances and run diagnostic commands.</p>
+            <div class="install-box">
+              <code>pip install krims-code-cli</code>
+              <button class="copy-code-btn" data-copy="pip install krims-code-cli">COPY</button>
+            </div>
+            <div class="project-links">
+              <a href="https://pypi.org/project/krims-code-cli/" target="_blank">PyPI PACKAGE</a>
+              <a href="https://github.com/Krylo-60/krims-code-cli" target="_blank">GITHUB</a>
+            </div>
+          </div>
+
+          <!-- SDK -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-header">
+              <span class="project-badge">NPM</span>
+              <h4>krims-code-sdk</h4>
+            </div>
+            <p>The core JavaScript client SDK used to integrate prompt history and route messages directly into chatbot models.</p>
+            <div class="install-box">
+              <code>npm i @krishivpb60/krims-code-sdk</code>
+              <button class="copy-code-btn" data-copy="npm i @krishivpb60/krims-code-sdk">COPY</button>
+            </div>
+            <div class="project-links">
+              <a href="https://www.npmjs.com/package/@krishivpb60/krims-code-sdk" target="_blank">NPM REGISTRY</a>
+              <a href="https://github.com/Krylo-60/krims-code-sdk" target="_blank">GITHUB</a>
+            </div>
+          </div>
+
+          <!-- IDE -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-header">
+              <span class="project-badge">Tauri IDE</span>
+              <h4>krims-code-ide</h4>
+            </div>
+            <p>A glassmorphic desktop environment built with Tauri and Rust, acting as a sovereign programmer sandbox console.</p>
+            <div class="project-tags">
+              <span>Rust</span>
+              <span>Tauri</span>
+              <span>HTML5</span>
+            </div>
+            <div class="project-links">
+              <span class="link-disabled">DESKTOP RELEASE COMING SOON</span>
+            </div>
+          </div>
+
+          <!-- Rojo Roblox -->
+          <div class="project-card">
+            <div class="card-glow"></div>
+            <div class="project-header">
+              <span class="project-badge">Roblox / Rojo</span>
+              <h4>krims-dimensions</h4>
+            </div>
+            <p>A Rojo project syncing local script changes directly into Roblox Studio games, organizing cybergame models.</p>
+            <div class="project-tags">
+              <span>Luau</span>
+              <span>Rojo Sync</span>
+              <span>Roblox</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Krylo-60/krims-dimensions" target="_blank">GITHUB REPO</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. BOT STATUS TAB -->
+      <section id="tab-status" class="tab-section">
+        <div class="hero-section">
+          <h2>KRIMS CODE AI MONITOR</h2>
+          <p>Track bot connection statuses, inspect gateway telemetries, and view server commandガイド.</p>
+        </div>
+
+        <div class="status-panel-grid">
+          <!-- Telemetry -->
+          <div class="status-telemetry-card">
+            <h4 class="card-title-mini">📡 LIVE TELEMETRY BEACON</h4>
+            <div class="live-status-row">
+              <div class="status-indicator">
+                <span class="status-dot pulsing"></span>
+                <span id="bot-status-text">BOT ONLINE</span>
+              </div>
+              <span id="gateway-ping" class="ping-badge">PING: 42ms</span>
+            </div>
+            
+            <div class="waveform-container">
+              <div class="waveform-header">
+                <span>GATEWAY WAVEFORM RESIDUALS</span>
+                <span>5.0s SPAN</span>
+              </div>
+              <canvas id="status-oscilloscope"></canvas>
+            </div>
+          </div>
+
+          <!-- Commands guide -->
+          <div class="commands-card">
+            <h4 class="card-title-mini">📖 BOT COMMAND GUIDE</h4>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1rem;">Use these commands inside your server channels to interact with the bot.</p>
+            <div class="commands-list">
+              <div class="command-row">
+                <div class="command-trigger"><code>!ask [prompt]</code></div>
+                <div class="command-desc">Asks the Gemini-powered AI engine any coding query.</div>
+              </div>
+              <div class="command-row">
+                <div class="command-trigger"><code>!ticket</code></div>
+                <div class="command-desc">Opens a secure private ticket channel for server assistance.</div>
+              </div>
+              <div class="command-row">
+                <div class="command-trigger"><code>!close</code></div>
+                <div class="command-desc">Closes the support ticket channel and deletes it after 5s.</div>
+              </div>
+              <div class="command-row">
+                <div class="command-trigger"><code>!diagnose</code></div>
+                <div class="command-desc">Compiles local and global network diagnostic embed statistics.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. AI SANDBOX TAB -->
+      <section id="tab-sandbox" class="tab-section">
+        <div class="hero-section">
+          <h2>KRIMS AI CHAT PLAYGROUND</h2>
+          <p>Test the Gemini chatbot logic right in your browser. Switch presets to change the bot's mood!</p>
+        </div>
+
+        <div class="sandbox-container">
+          <div class="sandbox-sidebar">
+            <h4 class="card-title-mini">🎭 CHAT CONFIGURATION</h4>
+            
+            <div class="control-group">
+              <label for="sandbox-personality">AI Personality</label>
+              <select id="sandbox-personality" class="select-field">
+                <option value="developer">💻 Confident Developer</option>
+                <option value="cyberpunk">🌌 Cyberpunk Netrunner</option>
+                <option value="sarcastic">🙄 Sarcastic Assistant</option>
+                <option value="scientist">🔬 Technical Researcher</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label>Identity Prompt</label>
+              <div id="sandbox-prompt-preview" class="prompt-preview-box">
+                Loading preset instructions...
+              </div>
+            </div>
+
+            <div class="quota-meter">
+              <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--text-muted); margin-bottom: 0.4rem;">
+                <span>SERVER RATE LIMITS</span>
+                <span>ACTIVE</span>
+              </div>
+              <div class="meter-bar">
+                <div class="meter-fill"></div>
+              </div>
+              <p style="font-size: 0.7rem; color: var(--text-muted); margin-top: 0.35rem;">Protected with a 10s cooldown per session.</p>
+            </div>
+          </div>
+
+          <div class="sandbox-chat-area">
+            <div class="chat-header-bar">
+              <span class="dot-online"></span>
+              <span>Krims Code AI - Sandbox Console</span>
+            </div>
+            <div class="chat-messages" id="chat-messages-box">
+              <div class="chat-bubble bot">
+                <div class="bubble-sender">Krims Code AI</div>
+                <div class="bubble-content">Yo! Welcome to the web sandbox. I'm connected to the live Gemini AI engine. Ask me any coding question or trigger custom instructions! Coded by Krishiv.</div>
+              </div>
+            </div>
+            <div class="chat-input-bar">
+              <input type="text" id="chat-input-field" placeholder="Ask a question (e.g. how do loops work?)...">
+              <button id="send-chat-btn">SEND QUERY</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+</body>
+</html>
