@@ -10,14 +10,20 @@ let lastAiMessageTime = 0;
 const COOLDOWN_MS = 10000; // 10s cooldown
 let cooldownTimer = null;
 
-// DOM loaded event handler
-document.addEventListener('DOMContentLoaded', () => {
+// Initialize all modules safely
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initAll);
+} else {
+  initAll();
+}
+
+function initAll() {
   initTabs();
   initMatrix();
   initOscilloscope();
   initCopyButtons();
   initSandboxChat();
-});
+}
 
 // 1. Navigation Tab Switching
 function initTabs() {
@@ -90,6 +96,10 @@ function initOscilloscope() {
   let phase = 0;
 
   function animate() {
+    if (canvas.width !== canvas.clientWidth || canvas.height !== canvas.clientHeight) {
+      canvas.width = canvas.clientWidth;
+      canvas.height = canvas.clientHeight;
+    }
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 
     // Draw background grid
